@@ -1,0 +1,8 @@
+{
+  "supabase_url": "https://你的项目 ID.supabase.co",
+  "supabase_key": "你的 anon 密钥",
+  "db_password": "",
+  "table_name": "ip_addresses",
+  "interval_minutes": 10,
+  "clipboard_delay_seconds": 5
+}
